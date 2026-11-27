@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101311" />
+    <meta name="description" content="Selected product design work by Nando — thoughtful digital products for work, money, and everyday life." />
+    <meta property="og:title" content="Nando — Product designer" />
+    <meta property="og:description" content="Thoughtful digital products for work, money, and everyday life." />
+    <meta property="og:type" content="website" />
+    <title>Nando — Product designer</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/projects.js" defer></script>
+    <script src="/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Nando, back to top">nando<span>®</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#work">Work <span>06</span></a>
+        <a href="#about">About</a>
+        <a class="nav-contact" href="#contact">More links <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero wrap" id="top" aria-labelledby="hero-title">
+        <div class="hero-meta"><span><i class="status-dot"></i> Product · Interaction · Visual</span><span>Selected work · 2026</span></div>
+        <div class="hero-main">
+          <div class="hero-copy">
+            <p class="eyebrow">Independent product designer</p>
+            <h1 id="hero-title">Making digital<br /><span>feel human.</span></h1>
+            <p class="hero-intro">I turn complicated ideas into clear, considered experiences people enjoy using.</p>
+            <a class="text-link" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="art-card art-card-back"><span class="art-line"></span><span class="art-line short"></span><span class="art-chart"><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="art-card art-card-front"><span class="art-top"><b></b><i></i></span><span class="art-feature"><b>↑</b><span><i></i><i></i></span></span><span class="art-line"></span><span class="art-line short"></span></div>
+            <span class="art-spark spark-a">✳</span><span class="art-spark spark-b">✳</span>
+          </div>
+        </div>
+        <div class="hero-foot"><span>Clarity in the details.<br />Care in the whole.</span><span class="scroll-cue">Scroll to explore <b>↓</b></span><span>Thoughtful work<br />for real people.</span></div>
+      </section>
+
+      <section class="work-section wrap" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">A few things I’ve been shaping</p><h2 id="work-title">Selected work<span class="count">06</span></h2></div>
+          <p class="section-note">Different problems, one common thread:<br />make the next step feel obvious.</p>
+        </div>
+        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="about-section wrap" id="about" aria-labelledby="about-title">
+        <div class="about-label"><p class="eyebrow">A little about me</p><span class="about-index">01 / 02</span></div>
+        <div class="about-body"><h2 id="about-title">Good design gives people<br /><em>room to think.</em></h2><div class="about-columns"><p>I’m Nando, a product designer drawn to the moments where a useful product can also feel calm, clear, and quietly delightful.</p><p>My work moves between product thinking, interaction design, and visual craft—from early concepts to the small details that make an interface feel complete.</p></div><div class="principles"><span><b>01</b> Start with people</span><span><b>02</b> Find the signal</span><span><b>03</b> Sweat the details</span></div></div>
+      </section>
+
+      <section class="contact-section wrap" id="contact" aria-labelledby="contact-title">
+        <div class="contact-kicker"><span class="status-dot"></span> More from Nando</div>
+        <div class="contact-main"><p class="eyebrow">Outside this page</p><h2 id="contact-title">Good work<br /><span>keeps going.</span></h2><p class="contact-note">Find the profile and source designs behind this portfolio.</p><div class="contact-links"><a class="contact-link" href="https://github.com/liaofernando" target="_blank" rel="noreferrer">GitHub profile <span aria-hidden="true">↗</span></a><a class="contact-link" href="https://www.figma.com/design/A45tLm6VjMBrQdJRUzHQ68/Nando-s-Portfolio" target="_blank" rel="noreferrer">Figma · Part 1 <span aria-hidden="true">↗</span></a><a class="contact-link" href="https://www.figma.com/design/4j6FEYftL0p1NyTUtFJ2WW/Nando-s-Portfolio--Part-2-" target="_blank" rel="noreferrer">Figma · Part 2 <span aria-hidden="true">↗</span></a></div></div>
+        <div class="contact-aside"><span class="aside-mark">n<span>.</span></span><p>Selected work<br />2026</p></div>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap"><a class="wordmark" href="#top">nando<span>®</span></a><span>Designed with care <i class="footer-spark">✳</i></span><span>© <span id="year"></span> Nando</span></footer>
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-shell"><button class="dialog-close" type="button" aria-label="Close project details">Close <span aria-hidden="true">×</span></button><div class="dialog-content" id="dialog-content"></div></div>
+    </dialog>
+  </body>
+</html>
