@@ -1,6 +1,6 @@
 # Nando — Product designer portfolio
 
-A responsive light-mode portfolio for Nando's six self-initiated product concepts. It presents product/UI/UX capabilities, project summaries, Figma design files, and four interactive browser demos.
+A responsive light-mode portfolio for Nando's six self-initiated product concepts. It presents product/UI/UX capabilities, project summaries, Figma design files, and four interactive browser demos. Email is the primary contact method.
 
 ## Demo status
 

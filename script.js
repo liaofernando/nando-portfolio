@@ -15,7 +15,7 @@
       <article class="project-card" style="--project-accent:var(--${project.accent})">
         <button class="project-open" type="button" data-project="${project.id}" aria-haspopup="dialog" aria-label="View ${project.title}: ${project.category}">
           ${artwork(project)}
-          <span class="project-card-meta"><span class="project-number">${project.number} / 06</span><span class="project-year">${project.year}</span></span>
+          <span class="project-card-meta"><span class="project-number">${project.number}</span><span class="project-year">${project.year}</span></span>
           <span class="project-title-row"><span><span class="project-category">${project.category}</span><strong>${project.title}</strong></span><span class="project-arrow" aria-hidden="true">↗</span></span>
           <span class="project-summary">${project.short}</span>
         </button>
