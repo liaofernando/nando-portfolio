@@ -3,6 +3,6 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "npm run build --prefix projects/finora && npm run build --prefix projects/mingle && npm run build --prefix projects/velora && mkdir -p projects/taskflow/dist && cp projects/taskflow/index.html projects/taskflow/styles.css projects/taskflow/app.js projects/taskflow/dist/ && rm -rf dist && mkdir -p dist/projects && cp -R projects/finora/dist dist/projects/finora && cp -R projects/mingle/dist dist/projects/mingle && cp -R projects/velora/dist dist/projects/velora && cp -R projects/taskflow/dist dist/projects/taskflow && cp index.html styles.css script.js projects.js favicon.svg dist/ && cp vercel.json dist/"
+    "build": "npm run build --prefix projects/finora && npm run build --prefix projects/mingle && npm run build --prefix projects/velora && mkdir -p projects/taskflow/dist && cp projects/taskflow/index.html projects/taskflow/styles.css projects/taskflow/app.js projects/taskflow/dist/ && rm -rf dist && mkdir -p dist/projects && cp -R projects/finora/dist dist/projects/finora && cp -R projects/mingle/dist dist/projects/mingle && cp -R projects/velora/dist dist/projects/velora && cp -R projects/taskflow/dist dist/projects/taskflow && cp index.html styles.css script.js projects.js favicon.svg dist/ && cp -R previews dist/previews && cp vercel.json dist/"
   }
 }

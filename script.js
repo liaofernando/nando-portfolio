@@ -5,23 +5,16 @@
   const dialogContent = document.querySelector("#dialog-content");
   let lastOpener = null;
 
-  const artwork = (kind, compact = false) => {
-    const bits = {
-      tasks: `<div class="mock-window"><div class="mock-rail"><b></b><i></i><i></i><i></i></div><div class="mock-board"><div class="mock-bar"><b></b><i></i></div><div class="mock-columns"><span><i></i><i></i></span><span><i></i><i></i><i></i></span><span><i></i><i></i></span></div></div></div>`,
-      orbit: `<div class="mock-window"><div class="mock-rail"><b></b><i></i><i></i><i></i></div><div class="mock-dashboard"><div class="mock-bar"><b></b><i></i></div><div class="mock-stats"><i></i><i></i><i></i></div><div class="mock-graph"><b></b><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>`,
-      mingle: `<div class="mock-chat"><div class="chat-list"><b></b><i></i><i></i><i></i><i></i></div><div class="chat-pane"><span class="bubble"></span><span class="bubble right"></span><span class="bubble"></span><span class="compose"></span></div></div>`,
-      commerce: `<div class="mock-window"><div class="mock-rail"><b></b><i></i><i></i><i></i><i></i></div><div class="mock-dashboard"><div class="mock-bar"><b></b><i></i></div><div class="mock-stats"><i></i><i></i><i></i><i></i></div><div class="mock-graph"><b></b><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="mock-table"><i></i><i></i><i></i></div></div></div>`,
-      finance: `<div class="finance-phone"><span class="phone-notch"></span><b>Good morning</b><strong>$4,280<span>.50</span></strong><i class="finance-chart"></i><div class="phone-row"><i></i><span></span><b></b></div><div class="phone-row"><i></i><span></span><b></b></div></div><div class="finance-orb"></div>`,
-      booking: `<div class="mock-window"><div class="mock-rail"><b></b><i></i><i></i><i></i></div><div class="mock-dashboard"><div class="mock-bar"><b></b><i></i></div><div class="mock-stats"><i></i><i></i><i></i></div><div class="mock-calendar"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>`
-    };
-    return `<div class="project-art art-${kind}${compact ? " art-compact" : ""}" aria-hidden="true"><div class="art-glow"></div>${bits[kind] ?? bits.tasks}<span class="art-caption">${kind === "commerce" ? "STORE OVERVIEW" : kind === "finance" ? "MONEY, IN VIEW" : kind === "booking" ? "STUDIO DASHBOARD" : kind === "mingle" ? "IN GOOD COMPANY" : kind === "orbit" ? "ONE SHARED VIEW" : "TEAM WORKSPACE"}</span></div>`;
+  const artwork = (project, compact = false) => {
+    const alt = `${project.title} interface preview`;
+    return `<div class="project-art${compact ? " art-compact" : ""}"><img class="project-preview" src="/previews/${project.id}.png" alt="${alt}" loading="lazy"><span class="art-caption">${project.demoStatus === "Browser demo" ? "INTERACTIVE DEMO" : "PRODUCT PREVIEW"}</span></div>`;
   };
 
   const renderCards = () => {
     grid.innerHTML = projects.map((project) => `
       <article class="project-card" style="--project-accent:var(--${project.accent})">
         <button class="project-open" type="button" data-project="${project.id}" aria-haspopup="dialog" aria-label="View ${project.title}: ${project.category}">
-          ${artwork(project.visual)}
+          ${artwork(project)}
           <span class="project-card-meta"><span class="project-number">${project.number} / 06</span><span class="project-year">${project.year}</span></span>
           <span class="project-title-row"><span><span class="project-category">${project.category}</span><strong>${project.title}</strong></span><span class="project-arrow" aria-hidden="true">↗</span></span>
           <span class="project-summary">${project.short}</span>
@@ -36,7 +29,7 @@
         <p class="eyebrow">Selected project / ${project.number}</p>
         <h2 id="dialog-title">${project.title}</h2>
         <p class="dialog-category">${project.category} <span>·</span> ${project.year}</p>
-        ${artwork(project.visual, true)}
+        ${artwork(project, true)}
         <div class="dialog-copy"><div><p class="eyebrow">The idea</p><p class="dialog-description">${project.description}</p></div><div><p class="eyebrow">Designed around</p><ul>${project.focus.map((item) => `<li>${item}</li>`).join("")}</ul></div></div>
         <p class="demo-status">${project.demoStatus === "Browser demo" ? "Interactive demo · Data stays in this browser" : "Interactive demo · Backend deployment is being prepared"}</p>
         <a class="demo-link${project.demoStatus !== "Browser demo" ? " is-pending" : ""}" href="${project.demo}" ${project.demoStatus !== "Browser demo" ? 'aria-disabled="true" tabindex="-1"' : ""}>${project.demoStatus === "Browser demo" ? "Open interactive demo" : "Demo deployment in progress"} <span aria-hidden="true">↗</span></a>
