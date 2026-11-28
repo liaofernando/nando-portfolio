@@ -1,0 +1,5 @@
+node_modules/
+projects/*/node_modules/
+projects/*/dist/
+dist/
+projects/*/*.tsbuildinfo

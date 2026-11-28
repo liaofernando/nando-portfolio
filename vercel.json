@@ -1,0 +1,6 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "installCommand": "npm install --prefix projects/finora && npm install --prefix projects/mingle && npm install --prefix projects/velora",
+  "cleanUrls": false
+}
