@@ -30,10 +30,12 @@
         <h2 id="dialog-title">${project.title}</h2>
         <p class="dialog-category">${project.category} <span>·</span> ${project.year}</p>
         ${artwork(project, true)}
+        <div class="project-actions">
+          <a class="demo-link${project.demoStatus !== "Browser demo" ? " is-pending" : ""}" href="${project.demo}" ${project.demoStatus !== "Browser demo" ? 'aria-disabled="true" tabindex="-1"' : ""}>${project.demoStatus === "Browser demo" ? "Open interactive demo" : "Demo deployment in progress"} <span aria-hidden="true">↗</span></a>
+          <a class="figma-link" href="${project.figma}" target="_blank" rel="noreferrer">Explore the design in Figma <span aria-hidden="true">↗</span></a>
+        </div>
         <div class="dialog-copy"><div><p class="eyebrow">The idea</p><p class="dialog-description">${project.description}</p></div><div><p class="eyebrow">Designed around</p><ul>${project.focus.map((item) => `<li>${item}</li>`).join("")}</ul></div></div>
         <p class="demo-status">${project.demoStatus === "Browser demo" ? "Interactive demo · Data stays in this browser" : "Interactive demo · Backend deployment is being prepared"}</p>
-        <a class="demo-link${project.demoStatus !== "Browser demo" ? " is-pending" : ""}" href="${project.demo}" ${project.demoStatus !== "Browser demo" ? 'aria-disabled="true" tabindex="-1"' : ""}>${project.demoStatus === "Browser demo" ? "Open interactive demo" : "Demo deployment in progress"} <span aria-hidden="true">↗</span></a>
-        <a class="figma-link" href="${project.figma}" target="_blank" rel="noreferrer">Explore the design in Figma <span aria-hidden="true">↗</span></a>
         <p class="concept-note">Concept project · Local browser demos keep data on this device. This is not production authentication or shared storage.</p>
       </div>`;
     dialog.showModal();
