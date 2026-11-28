@@ -11,7 +11,7 @@ window.portfolioProjects = [
     description: "An operations platform concept that gathers customer workspaces, subscriptions, billing, and support into a shared view—so teams can understand what needs attention.",
     focus: ["Operations overview", "Customer workspaces", "Subscriptions, billing & support"],
     figma: "https://www.figma.com/design/A45tLm6VjMBrQdJRUzHQ68/Nando-s-Portfolio?node-id=14-39",
-    visual: "orbit", demo: "/projects/orbit/", demoStatus: "Backend setup needed"
+    visual: "orbit", demo: "/projects/orbit/", demoStatus: "Browser demo"
   },
   {
     id: "mingle", number: "03", title: "Mingle", category: "Messaging app", year: "2026", accent: "pink", short: "Closer, one message away.",
@@ -39,6 +39,6 @@ window.portfolioProjects = [
     description: "A digital product concept for a service business: a connected workspace for bookings, customers, services, team, and availability, shaped around a softer day-to-day rhythm.",
     focus: ["Bookings calendar", "Services, team & customers", "Availability settings"],
     figma: "https://www.figma.com/design/4j6FEYftL0p1NyTUtFJ2WW/Nando-s-Portfolio--Part-2-?node-id=2-2201",
-    visual: "booking", demo: "/projects/lumabook/", demoStatus: "Backend setup needed"
+    visual: "booking", demo: "/projects/lumabook/", demoStatus: "Browser demo"
   }
 ];

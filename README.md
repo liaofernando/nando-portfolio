@@ -1,11 +1,10 @@
 # Nando — Product designer portfolio
 
-A responsive light-mode portfolio for Nando's six self-initiated product concepts. It presents product/UI/UX capabilities, project summaries, Figma design files, and four interactive browser demos. Email is the primary contact method.
+A responsive light-mode portfolio for Nando's six self-initiated product concepts. It presents product/UI/UX capabilities, project summaries, Figma design files, and six interactive demos. Email is the primary contact method.
 
 ## Demo status
 
-- **TaskFlow, Mingle, VELORA, Finora:** static interactive demos. Data is saved in each visitor's browser storage. These are not shared multi-user services or production authentication.
-- **LumaBook, ORBIT:** full demos with Node APIs and local JSON/SQLite persistence. They are not in the static deployment yet. Public deployment requires a persistent backend/database migration.
+- **All six projects:** static interactive demos. ORBIT and LumaBook save fictional sample records in each visitor’s browser storage. The other four also use visitor-local storage. None is a shared service or real authentication.
 
 ## Run locally
 
@@ -13,15 +12,17 @@ A responsive light-mode portfolio for Nando's six self-initiated product concept
 npm install --prefix projects/finora
 npm install --prefix projects/mingle
 npm install --prefix projects/velora
+npm ci --prefix projects/orbit
+npm ci --prefix projects/lumabook
 npm run build
 python3 -m http.server 4173 -d dist
 ```
 
-Open <http://localhost:4173>. Demo routes are `/projects/taskflow/`, `/projects/mingle/`, `/projects/velora/`, and `/projects/finora/`.
+Open <http://localhost:4173>. Demo routes are `/projects/taskflow/`, `/projects/orbit/`, `/projects/mingle/`, `/projects/velora/`, `/projects/finora/`, and `/projects/lumabook/`. LumaBook’s public booking flow is at `/projects/lumabook/#book`.
 
 ## Vercel
 
-`vercel.json` builds and publishes the portfolio plus four static demos. Set the Vercel project root to this repository root. No Vercel or Supabase credentials are committed here.
+`vercel.json` builds and publishes the portfolio and all six browser-only demos from this repository. Set the Vercel project root to this repository root. No Supabase or backend service is used.
 
 ## Before publishing
 

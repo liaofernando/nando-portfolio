@@ -1,0 +1,601 @@
+{
+  "settings": {
+    "businessName": "Aster House Wellness",
+    "tagline": "A softer place to land.",
+    "description": "Thoughtful treatments and small rituals for everyday wellbeing.",
+    "address": "18 Jalan Kemang Raya, Jakarta Selatan",
+    "email": "hello@asterhouse.example",
+    "phone": "+62 21 555 0198",
+    "currency": "IDR",
+    "timezone": "Asia/Jakarta",
+    "minNoticeHours": 2,
+    "maxAdvanceDays": 60,
+    "cancellationHours": 12,
+    "publicBooking": true,
+    "hours": [
+      {
+        "day": 0,
+        "open": "10:00",
+        "close": "16:00",
+        "breaks": []
+      },
+      {
+        "day": 1,
+        "open": "09:00",
+        "close": "19:00",
+        "breaks": [
+          [
+            "13:00",
+            "14:00"
+          ]
+        ]
+      },
+      {
+        "day": 2,
+        "open": "09:00",
+        "close": "19:00",
+        "breaks": [
+          [
+            "13:00",
+            "14:00"
+          ]
+        ]
+      },
+      {
+        "day": 3,
+        "open": "09:00",
+        "close": "19:00",
+        "breaks": [
+          [
+            "13:00",
+            "14:00"
+          ]
+        ]
+      },
+      {
+        "day": 4,
+        "open": "09:00",
+        "close": "19:00",
+        "breaks": [
+          [
+            "13:00",
+            "14:00"
+          ]
+        ]
+      },
+      {
+        "day": 5,
+        "open": "09:00",
+        "close": "19:00",
+        "breaks": [
+          [
+            "13:00",
+            "14:00"
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "open": "09:00",
+        "close": "17:00",
+        "breaks": [
+          [
+            "13:00",
+            "13:30"
+          ]
+        ]
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "svc-reset",
+      "name": "The Reset Ritual",
+      "category": "Massage",
+      "description": "A restorative full-body massage with warm botanical oil.",
+      "duration": 60,
+      "buffer": 15,
+      "price": 950000,
+      "active": true,
+      "staffIds": [
+        "st-maya",
+        "st-ari"
+      ],
+      "image": "🌿"
+    },
+    {
+      "id": "svc-glow",
+      "name": "Glow Facial",
+      "category": "Skin",
+      "description": "A brightening facial tailored to your skin on the day.",
+      "duration": 75,
+      "buffer": 10,
+      "price": 1150000,
+      "active": true,
+      "staffIds": [
+        "st-maya",
+        "st-sari"
+      ],
+      "image": "✨"
+    },
+    {
+      "id": "svc-sound",
+      "name": "Sound Bath",
+      "category": "Wellness",
+      "description": "A grounding private sound session for deep rest.",
+      "duration": 45,
+      "buffer": 10,
+      "price": 700000,
+      "active": true,
+      "staffIds": [
+        "st-ari"
+      ],
+      "image": "🔔"
+    },
+    {
+      "id": "svc-consult",
+      "name": "Wellness Consultation",
+      "category": "Consultation",
+      "description": "A one-to-one session to create your personal wellness plan.",
+      "duration": 30,
+      "buffer": 0,
+      "price": 450000,
+      "active": true,
+      "staffIds": [
+        "st-sari"
+      ],
+      "image": "☀️"
+    }
+  ],
+  "staff": [
+    {
+      "id": "st-maya",
+      "name": "Maya Putri",
+      "email": "maya@asterhouse.example",
+      "phone": "+62 812 3456 7890",
+      "role": "Practitioner",
+      "active": true,
+      "serviceIds": [
+        "svc-reset",
+        "svc-glow"
+      ],
+      "hours": [
+        {
+          "day": 0,
+          "open": "10:00",
+          "close": "16:00",
+          "breaks": []
+        },
+        {
+          "day": 1,
+          "open": "09:00",
+          "close": "19:00",
+          "breaks": [
+            [
+              "13:00",
+              "14:00"
+            ]
+          ]
+        },
+        {
+          "day": 2,
+          "open": "09:00",
+          "close": "19:00",
+          "breaks": [
+            [
+              "13:00",
+              "14:00"
+            ]
+          ]
+        },
+        {
+          "day": 3,
+          "open": "09:00",
+          "close": "19:00",
+          "breaks": [
+            [
+              "13:00",
+              "14:00"
+            ]
+          ]
+        },
+        {
+          "day": 4,
+          "open": "09:00",
+          "close": "19:00",
+          "breaks": [
+            [
+              "13:00",
+              "14:00"
+            ]
+          ]
+        },
+        {
+          "day": 5,
+          "open": "09:00",
+          "close": "19:00",
+          "breaks": [
+            [
+              "13:00",
+              "14:00"
+            ]
+          ]
+        },
+        {
+          "day": 6,
+          "open": "09:00",
+          "close": "17:00",
+          "breaks": [
+            [
+              "13:00",
+              "13:30"
+            ]
+          ]
+        }
+      ],
+      "timeOff": []
+    },
+    {
+      "id": "st-ari",
+      "name": "Ari Wibowo",
+      "email": "ari@asterhouse.example",
+      "phone": "+62 813 7777 1234",
+      "role": "Practitioner",
+      "active": true,
+      "serviceIds": [
+        "svc-reset",
+        "svc-sound"
+      ],
+      "hours": [
+        {
+          "day": 0,
+          "open": "10:00",
+          "close": "16:00",
+          "breaks": []
+        },
+        {
+          "day": 1,
+          "open": "09:00",
+          "close": "19:00",
+          "breaks": [
+            [
+              "13:00",
+              "14:00"
+            ]
+          ]
+        },
+        {
+          "day": 2,
+          "open": "09:00",
+          "close": "19:00",
+          "breaks": [
+            [
+              "13:00",
+              "14:00"
+            ]
+          ]
+        },
+        {
+          "day": 3,
+          "open": "09:00",
+          "close": "19:00",
+          "breaks": [
+            [
+              "13:00",
+              "14:00"
+            ]
+          ]
+        },
+        {
+          "day": 4,
+          "open": "09:00",
+          "close": "19:00",
+          "breaks": [
+            [
+              "13:00",
+              "14:00"
+            ]
+          ]
+        },
+        {
+          "day": 5,
+          "open": "09:00",
+          "close": "19:00",
+          "breaks": [
+            [
+              "13:00",
+              "14:00"
+            ]
+          ]
+        },
+        {
+          "day": 6,
+          "open": "09:00",
+          "close": "17:00",
+          "breaks": [
+            [
+              "13:00",
+              "13:30"
+            ]
+          ]
+        }
+      ],
+      "timeOff": []
+    },
+    {
+      "id": "st-sari",
+      "name": "Sari Dewi",
+      "email": "sari@asterhouse.example",
+      "phone": "+62 811 2233 4455",
+      "role": "Practitioner",
+      "active": true,
+      "serviceIds": [
+        "svc-glow",
+        "svc-consult"
+      ],
+      "hours": [
+        {
+          "day": 0,
+          "open": "10:00",
+          "close": "16:00",
+          "breaks": []
+        },
+        {
+          "day": 1,
+          "open": "09:00",
+          "close": "19:00",
+          "breaks": [
+            [
+              "13:00",
+              "14:00"
+            ]
+          ]
+        },
+        {
+          "day": 2,
+          "open": "09:00",
+          "close": "19:00",
+          "breaks": [
+            [
+              "13:00",
+              "14:00"
+            ]
+          ]
+        },
+        {
+          "day": 3,
+          "open": "09:00",
+          "close": "19:00",
+          "breaks": [
+            [
+              "13:00",
+              "14:00"
+            ]
+          ]
+        },
+        {
+          "day": 4,
+          "open": "09:00",
+          "close": "19:00",
+          "breaks": [
+            [
+              "13:00",
+              "14:00"
+            ]
+          ]
+        },
+        {
+          "day": 5,
+          "open": "09:00",
+          "close": "19:00",
+          "breaks": [
+            [
+              "13:00",
+              "14:00"
+            ]
+          ]
+        },
+        {
+          "day": 6,
+          "open": "09:00",
+          "close": "17:00",
+          "breaks": [
+            [
+              "13:00",
+              "13:30"
+            ]
+          ]
+        }
+      ],
+      "timeOff": []
+    }
+  ],
+  "customers": [
+    {
+      "id": "cus-lina",
+      "name": "Lina Santoso",
+      "email": "lina.s@example.com",
+      "phone": "+62 812 7654 0912",
+      "notes": "Prefers quiet room."
+    },
+    {
+      "id": "cus-raka",
+      "name": "Raka Pratama",
+      "email": "raka.p@example.com",
+      "phone": "+62 813 3456 1020",
+      "notes": ""
+    },
+    {
+      "id": "cus-nadia",
+      "name": "Nadia Wijaya",
+      "email": "nadia.w@example.com",
+      "phone": "+62 811 2030 4050",
+      "notes": ""
+    },
+    {
+      "id": "cus-dewi",
+      "name": "Dewi Kusuma",
+      "email": "dewi.k@example.com",
+      "phone": "+62 812 9087 6543",
+      "notes": "First visit."
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk-001",
+      "reference": "LB-K-001",
+      "customerId": "cus-lina",
+      "serviceId": "svc-reset",
+      "staffId": "st-maya",
+      "start": "2026-11-27T03:00:00.000Z",
+      "end": "2026-11-27T04:00:00.000Z",
+      "duration": 60,
+      "price": 950000,
+      "status": "confirmed",
+      "notes": "",
+      "history": [
+        {
+          "status": "confirmed",
+          "at": "2026-11-27T03:51:42.305Z",
+          "by": "System"
+        }
+      ]
+    },
+    {
+      "id": "bk-002",
+      "reference": "LB-K-002",
+      "customerId": "cus-raka",
+      "serviceId": "svc-glow",
+      "staffId": "st-sari",
+      "start": "2026-11-27T04:30:00.000Z",
+      "end": "2026-11-27T05:45:00.000Z",
+      "duration": 75,
+      "price": 1150000,
+      "status": "pending",
+      "notes": "",
+      "history": [
+        {
+          "status": "pending",
+          "at": "2026-11-27T03:51:42.305Z",
+          "by": "System"
+        }
+      ]
+    },
+    {
+      "id": "bk-003",
+      "reference": "LB-K-003",
+      "customerId": "cus-nadia",
+      "serviceId": "svc-sound",
+      "staffId": "st-ari",
+      "start": "2026-11-27T08:00:00.000Z",
+      "end": "2026-11-27T08:45:00.000Z",
+      "duration": 45,
+      "price": 700000,
+      "status": "confirmed",
+      "notes": "",
+      "history": [
+        {
+          "status": "confirmed",
+          "at": "2026-11-27T03:51:42.305Z",
+          "by": "System"
+        }
+      ]
+    },
+    {
+      "id": "bk-004",
+      "reference": "LB-K-004",
+      "customerId": "cus-dewi",
+      "serviceId": "svc-consult",
+      "staffId": "st-sari",
+      "start": "2026-11-28T02:30:00.000Z",
+      "end": "2026-11-28T03:00:00.000Z",
+      "duration": 30,
+      "price": 450000,
+      "status": "confirmed",
+      "notes": "",
+      "history": [
+        {
+          "status": "confirmed",
+          "at": "2026-11-27T03:51:42.305Z",
+          "by": "System"
+        }
+      ]
+    },
+    {
+      "id": "bk-005",
+      "reference": "LB-K-005",
+      "customerId": "cus-raka",
+      "serviceId": "svc-reset",
+      "staffId": "st-ari",
+      "start": "2026-11-25T07:00:00.000Z",
+      "end": "2026-11-25T08:00:00.000Z",
+      "duration": 60,
+      "price": 950000,
+      "status": "completed",
+      "notes": "",
+      "history": [
+        {
+          "status": "completed",
+          "at": "2026-11-27T03:51:42.305Z",
+          "by": "System"
+        }
+      ]
+    },
+    {
+      "id": "bk-006",
+      "reference": "LB-K-006",
+      "customerId": "cus-lina",
+      "serviceId": "svc-glow",
+      "staffId": "st-maya",
+      "start": "2026-11-26T09:00:00.000Z",
+      "end": "2026-11-26T10:15:00.000Z",
+      "duration": 75,
+      "price": 1150000,
+      "status": "cancelled",
+      "notes": "",
+      "history": [
+        {
+          "status": "cancelled",
+          "at": "2026-11-27T03:51:42.305Z",
+          "by": "System"
+        }
+      ]
+    },
+    {
+      "id": "bk-007",
+      "reference": "LB-K-007",
+      "customerId": "cus-dewi",
+      "serviceId": "svc-sound",
+      "staffId": "st-ari",
+      "start": "2026-11-24T04:00:00.000Z",
+      "end": "2026-11-24T04:45:00.000Z",
+      "duration": 45,
+      "price": 700000,
+      "status": "no-show",
+      "notes": "",
+      "history": [
+        {
+          "status": "no-show",
+          "at": "2026-11-27T03:51:42.305Z",
+          "by": "System"
+        }
+      ]
+    }
+  ],
+  "statusHistory": [],
+  "holidays": [],
+  "users": [
+    {
+      "id": "u-owner",
+      "name": "Nadia Rahman",
+      "email": "owner@asterhouse.demo",
+      "role": "owner"
+    },
+    {
+      "id": "u-staff",
+      "name": "Front Desk",
+      "email": "staff@asterhouse.demo",
+      "role": "staff"
+    }
+  ]
+}
