@@ -40,5 +40,11 @@ window.portfolioProjects = [
     focus: ["Bookings calendar", "Services, team & customers", "Availability settings"],
     figma: "https://www.figma.com/design/4j6FEYftL0p1NyTUtFJ2WW/Nando-s-Portfolio--Part-2-?node-id=2-2201",
     visual: "booking", demo: "/projects/lumabook/", demoStatus: "Browser demo"
+  },
+  {
+    id: "mobil-bekas", number: "07", title: "Mobil Bekas", category: "Used-car dealer website", year: "2026", accent: "amber", short: "A clean showroom online, with a full admin dashboard behind it.",
+    description: "A live catalog website for a used-car dealer: visitors browse stock and reach the dealer on WhatsApp, while owners manage cars, photos, sales and admin accounts from a secure seller-style dashboard.",
+    focus: ["Auto-sliding stock showcase", "Admin login & product manager (up to 10 photos)", "Sales tracking and team accounts"],
+    figma: "", visual: "cars", demo: "https://mobil-bekas-1vm.pages.dev", demoStatus: "Browser demo", live: true
   }
 ];
