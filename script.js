@@ -62,7 +62,6 @@
     if (!intro || intro.hidden) return then?.();
     intro.classList.add("is-leaving");
     document.documentElement.classList.remove("intro-lock");
-    sessionStorage.setItem("introSeen", "1");
     setTimeout(() => { intro.hidden = true; then?.(); }, reduce ? 0 : 520);
   };
   if (intro) {
@@ -73,8 +72,7 @@
         <span class="intro-meta"><span class="intro-num">${p.number}</span><strong>${p.title}</strong><small>${p.category}</small></span>
         <span class="intro-go" aria-hidden="true">→</span>
       </button>`).join("");
-    if (sessionStorage.getItem("introSeen")) intro.hidden = true;
-    else {
+    {
       document.documentElement.classList.add("intro-lock");
       requestAnimationFrame(() => intro.classList.add("is-in"));
     }
