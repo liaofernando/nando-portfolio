@@ -176,3 +176,6 @@ button { color: inherit; font: inherit; }
 .intro-all:hover span { transform: translateY(3px); }
 @media (max-width: 640px) { .intro { place-items: start center; padding: 40px 18px 32px; } .intro-title { margin-bottom: 24px; } .intro-grid { grid-template-columns: 1fr; gap: 10px; } .intro-all { width: 100%; justify-content: center; } }
 @media (prefers-reduced-motion: reduce) { .intro, .intro *, .intro-glow { animation: none !important; transition-duration: .01s !important; transition-delay: 0s !important; } }
+/* Lock page scroll behind popups */
+html:has(.project-dialog[open]), html:has(.project-dialog[open]) body { overflow: hidden; }
+.project-dialog, .intro { overscroll-behavior: contain; }
