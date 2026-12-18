@@ -3,7 +3,7 @@ window.portfolioProjects = [
     id: "mobil-bekas", number: "01", title: "Mobil Bekas", category: "Used-car dealer website", year: "2026", accent: "amber", short: "A clean showroom online, with a full admin dashboard behind it.",
     description: "A live catalog website for a used-car dealer: visitors browse stock and reach the dealer on WhatsApp, while owners manage cars, photos, sales and admin accounts from a secure seller-style dashboard.",
     focus: ["Auto-sliding stock showcase", "Admin login & product manager (up to 10 photos)", "Sales tracking and team accounts"],
-    figma: "", visual: "cars", demo: "https://mobil-bekas-1vm.pages.dev", demoStatus: "Browser demo", live: true
+    figma: "", visual: "cars", demo: "https://mobil-bekas-1vm.pages.dev", demoStatus: "Browser demo", live: true, pitch: "/#mobilbekas"
   },
   {
     id: "taskflow", number: "02", title: "TaskFlow", category: "Project & team management", year: "2026", accent: "mint", short: "A steadier rhythm for teams doing their best work.",

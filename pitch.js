@@ -1,0 +1,151 @@
+/* Presentation page for the Mobil Bekas website package — shown at /#mobilbekas */
+(() => {
+  const DEMO = "https://mobil-bekas-1vm.pages.dev";
+  const MAIL = "fernandoliaw@yahoo.com";
+  const mail = (subject) => `mailto:${MAIL}?subject=${encodeURIComponent(subject)}`;
+  const check = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+  const features = [
+    ["Katalog stok online", "Semua mobil tampil rapi dengan foto, harga, tahun, kilometer dan spesifikasi lengkap."],
+    ["Slider mobil unggulan", "Halaman depan menampilkan stok yang berganti otomatis, langsung menarik perhatian."],
+    ["Cari & filter pintar", "Pengunjung menyaring berdasarkan merek, harga, tipe dan urutan dalam hitungan detik."],
+    ["Galeri hingga 10 foto", "Setiap mobil bisa punya 10 foto dengan deskripsi kondisi dan kelengkapan surat."],
+    ["Tombol WhatsApp per mobil", "Pembeli langsung chat dengan pesan berisi nama dan tahun mobil yang diminati."],
+    ["Dashboard admin", "Tambah, edit, hapus dan tandai terjual tanpa perlu paham coding."],
+    ["Multi akun admin", "Owner membuat akun untuk staf, mengatur akses, reset password dan menonaktifkan akun."],
+    ["Laporan penjualan", "Riwayat mobil terjual, omzet per bulan dan nilai stok terlihat di satu layar."],
+    ["Aman & cepat", "Login terenkripsi, batas percobaan login, dan hosting global Cloudflare yang cepat di HP."],
+  ];
+
+  const plans = [
+    { name: "Starter", price: "299rb", note: "Untuk showroom yang baru mulai online.", items: ["Website katalog + halaman Tentang kami", "Hingga 30 mobil aktif", "1 akun admin", "Tombol & pesan WhatsApp otomatis", "Subdomain gratis", "Dukungan via WhatsApp"] },
+    { name: "Bisnis", price: "499rb", note: "Paling pas untuk showroom yang aktif jualan.", popular: true, items: ["Semua fitur Starter", "Mobil tanpa batas", "Hingga 5 akun admin", "Laporan penjualan & omzet", "Domain .com gratis tahun pertama", "Update konten 2× per bulan"] },
+    { name: "Pro", price: "899rb", note: "Untuk dealer dengan banyak cabang & tim.", items: ["Semua fitur Bisnis", "Akun admin tanpa batas", "Simulasi kredit di setiap mobil", "SEO dasar & Google Business Profile", "Laporan pengunjung bulanan", "Prioritas dukungan, respon < 2 jam"] },
+  ];
+
+  const addons = [
+    ["Simulasi kredit", "Kalkulator DP & cicilan per mobil.", "Rp750rb", "sekali"],
+    ["Domain sendiri", ".com / .co.id atas nama showroom.", "Rp250rb", "per tahun"],
+    ["Foto produk profesional", "Foto 10 mobil di showroom Anda (Jabodetabek).", "Rp1,2jt", "per sesi"],
+    ["Input stok awal", "Kami masukkan data & foto stok lama Anda.", "Rp15rb", "per mobil"],
+    ["Desain logo & warna", "Identitas visual baru untuk showroom.", "Rp1,5jt", "sekali"],
+    ["Halaman promo", "Landing page untuk event atau diskon musiman.", "Rp500rb", "per halaman"],
+    ["Fitur custom", "Booking test drive, tukar tambah, dan lainnya.", "Mulai Rp1jt", "sekali"],
+  ];
+
+  const steps = [
+    ["Konsultasi", "Ngobrol kebutuhan, pilih paket dan add-on."],
+    ["Setup 3–7 hari", "Kami pasang nama, logo, warna, kontak dan stok awal."],
+    ["Review", "Anda cek dan minta revisi sampai pas."],
+    ["Online", "Website live, tim Anda dilatih memakai dashboard."],
+  ];
+
+  const faqs = [
+    ["Apakah ada biaya di depan?", "Tidak ada biaya pembuatan untuk paket bulanan. Pembayaran pertama dilakukan setelah website siap online."],
+    ["Bisa berhenti kapan saja?", "Bisa. Minimum berlangganan 3 bulan, setelah itu bisa berhenti dengan pemberitahuan 30 hari."],
+    ["Apakah saya bisa update stok sendiri?", "Bisa. Dashboard admin dibuat sesederhana marketplace: isi data, unggah foto, simpan."],
+    ["Bagaimana kalau butuh fitur di luar paket?", "Pilih dari add-on, atau ceritakan kebutuhan Anda dan kami buatkan penawaran fitur custom."],
+  ];
+
+  const html = `
+  <div class="pitch-top wrap"><a class="pitch-back" href="#work"><span aria-hidden="true">←</span> Kembali ke portfolio</a><span class="pitch-tag">Proposal layanan · 2026</span></div>
+
+  <section class="pitch-hero wrap">
+    <div class="pitch-hero-copy">
+      <p class="eyebrow">Website untuk showroom mobil bekas</p>
+      <h1>Stok Anda online,<br /><span>pembeli datang lewat WhatsApp.</span></h1>
+      <p class="pitch-lead">Website katalog dan dashboard admin siap pakai untuk showroom mobil bekas. Tanpa coding, tanpa ribet, online dalam 7 hari.</p>
+      <div class="pitch-cta"><a class="pitch-btn" href="#paket">Lihat paket harga</a><a class="pitch-btn ghost" href="${DEMO}" target="_blank" rel="noreferrer">Coba demo langsung <span aria-hidden="true">↗</span></a></div>
+      <ul class="pitch-points"><li>${check}Mulai Rp299rb / bulan</li><li>${check}Tanpa biaya pembuatan</li><li>${check}Bisa update stok sendiri</li></ul>
+    </div>
+    <div class="pitch-shot"><img src="/previews/mobil-bekas.png" alt="Tampilan website Mobil Bekas" /></div>
+  </section>
+
+  <section class="pitch-sec wrap">
+    <div class="pitch-head"><p class="eyebrow">Masalahnya</p><h2>Jualan lewat status dan grup itu melelahkan.</h2></div>
+    <div class="pitch-pains">
+      <div><b>01</b><p>Foto stok tercecer di galeri HP dan grup WhatsApp, susah dicari pembeli.</p></div>
+      <div><b>02</b><p>Pertanyaan yang sama dijawab berulang: harga, tahun, kilometer, masih ada atau tidak.</p></div>
+      <div><b>03</b><p>Marketplace penuh pesaing, dan showroom Anda tidak terlihat profesional.</p></div>
+    </div>
+  </section>
+
+  <section class="pitch-sec wrap">
+    <div class="pitch-head"><p class="eyebrow">Yang Anda dapatkan</p><h2>Semua yang showroom butuhkan, dalam satu website.</h2></div>
+    <div class="pitch-features">${features.map(([t, d], i) => `<article style="--i:${i}"><span class="pf-num">${String(i + 1).padStart(2, "0")}</span><h3>${t}</h3><p>${d}</p></article>`).join("")}</div>
+  </section>
+
+  <section class="pitch-sec wrap" id="paket">
+    <div class="pitch-head"><p class="eyebrow">Paket berlangganan</p><h2>Harga bulanan, tanpa biaya pembuatan.</h2><p class="pitch-sub">Semua paket sudah termasuk hosting, keamanan, backup, dan perbaikan bug.</p></div>
+    <div class="pitch-plans">${plans.map((p) => `
+      <article class="plan${p.popular ? " is-popular" : ""}">
+        ${p.popular ? '<span class="plan-badge">Paling populer</span>' : ""}
+        <h3>${p.name}</h3><p class="plan-note">${p.note}</p>
+        <p class="plan-price"><span>Rp</span>${p.price}<small>/bulan</small></p>
+        <a class="pitch-btn${p.popular ? "" : " ghost"}" href="${mail(`Paket ${p.name} — Website Showroom`)}">Pilih ${p.name}</a>
+        <ul>${p.items.map((x) => `<li>${check}${x}</li>`).join("")}</ul>
+      </article>`).join("")}</div>
+    <p class="pitch-fine">Bayar tahunan, hemat 2 bulan. Harga belum termasuk PPN.</p>
+  </section>
+
+  <section class="pitch-sec wrap">
+    <div class="pitch-head"><p class="eyebrow">Add-on</p><h2>Tambah fitur sesuai kebutuhan.</h2></div>
+    <div class="pitch-addons">${addons.map(([t, d, p, u]) => `<div class="addon"><div><h3>${t}</h3><p>${d}</p></div><div class="addon-price"><b>${p}</b><small>${u}</small></div></div>`).join("")}</div>
+  </section>
+
+  <section class="pitch-sec wrap">
+    <div class="pitch-head"><p class="eyebrow">Alur kerja</p><h2>Dari obrolan sampai online, sekitar satu minggu.</h2></div>
+    <ol class="pitch-steps">${steps.map(([t, d], i) => `<li><span>${i + 1}</span><h3>${t}</h3><p>${d}</p></li>`).join("")}</ol>
+  </section>
+
+  <section class="pitch-sec wrap">
+    <div class="pitch-head"><p class="eyebrow">Pertanyaan umum</p><h2>Yang sering ditanyakan.</h2></div>
+    <div class="pitch-faq">${faqs.map(([q, a]) => `<details><summary>${q}<span aria-hidden="true">+</span></summary><p>${a}</p></details>`).join("")}</div>
+  </section>
+
+  <section class="pitch-final wrap">
+    <h2>Siap bawa showroom Anda online?</h2>
+    <p>Ceritakan showroom Anda, dan saya kirimkan rekomendasi paket dalam 1×24 jam.</p>
+    <div class="pitch-cta"><a class="pitch-btn" href="${mail("Konsultasi — Website Showroom Mobil Bekas")}">Konsultasi gratis</a><a class="pitch-btn ghost" href="${DEMO}" target="_blank" rel="noreferrer">Buka demo <span aria-hidden="true">↗</span></a></div>
+  </section>`;
+
+  const view = document.createElement("div");
+  view.className = "pitch";
+  view.id = "mobilbekas-view";
+  view.setAttribute("aria-label", "Presentasi website Mobil Bekas");
+  view.hidden = true;
+  view.innerHTML = html;
+  document.body.appendChild(view);
+
+  let wasOn = false;
+  const route = () => {
+    const on = location.hash === "#mobilbekas";
+    document.documentElement.classList.toggle("pitch-on", on);
+    view.hidden = !on;
+    if (on) {
+      document.querySelector("#project-dialog")?.open && document.querySelector("#project-dialog").close();
+      document.title = "Website Showroom Mobil Bekas — Paket & Harga";
+      window.scrollTo(0, 0);
+      view.classList.remove("is-in");
+      requestAnimationFrame(() => requestAnimationFrame(() => view.classList.add("is-in")));
+    } else {
+      document.title = "Nando — Product Designer & UI/UX";
+      if (wasOn && location.hash) document.querySelector(location.hash)?.scrollIntoView();
+    }
+    wasOn = on;
+  };
+  // in-page anchors inside the pitch (e.g. #paket) should scroll, not leave the view
+  view.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href="#paket"]');
+    if (!a) return;
+    e.preventDefault();
+    document.querySelector("#paket").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  view.addEventListener("pointermove", (e) => {
+    const c = e.target.closest(".pitch-features article"); if (!c) return;
+    const r = c.getBoundingClientRect();
+    c.style.setProperty("--mx", `${e.clientX - r.left}px`); c.style.setProperty("--my", `${e.clientY - r.top}px`);
+  });
+  window.addEventListener("hashchange", route);
+  route();
+})();

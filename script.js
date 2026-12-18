@@ -31,6 +31,7 @@
         ${artwork(project, true)}
         <div class="project-actions">
           <a class="demo-link${project.demoStatus !== "Browser demo" ? " is-pending" : ""}" href="${project.demo}"${project.live ? ' target="_blank" rel="noreferrer"' : ""} ${project.demoStatus !== "Browser demo" ? 'aria-disabled="true" tabindex="-1"' : ""}>${project.demoStatus === "Browser demo" ? "Open interactive demo" : "Demo deployment in progress"} <span aria-hidden="true">↗</span></a>
+          ${project.pitch ? `<a class="figma-link pitch-link" href="${project.pitch}">View presentation & pricing <span aria-hidden="true">→</span></a>` : ""}
           ${project.figma ? `<a class="figma-link" href="${project.figma}" target="_blank" rel="noreferrer">Explore the design in Figma <span aria-hidden="true">↗</span></a>` : ""}
         </div>
         <div class="dialog-copy"><div><p class="eyebrow">The idea</p><p class="dialog-description">${project.description}</p></div><div><p class="eyebrow">Designed around</p><ul>${project.focus.map((item) => `<li>${item}</li>`).join("")}</ul></div></div>
@@ -64,7 +65,8 @@
     document.documentElement.classList.remove("intro-lock");
     setTimeout(() => { intro.hidden = true; then?.(); }, reduce ? 0 : 520);
   };
-  if (intro) {
+  if (intro && location.hash === "#mobilbekas") intro.hidden = true;
+  else if (intro) {
     const list = intro.querySelector(".intro-grid");
     list.innerHTML = projects.map((p, i) => `
       <button class="intro-tile" type="button" data-pick="${p.id}" style="--project-accent:var(--${p.accent});--i:${i}">
