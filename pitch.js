@@ -31,7 +31,7 @@
 
   const addons = [
     ["Simulasi kredit", "Kalkulator DP & cicilan per mobil.", "Rp750rb", "sekali"],
-    ["Domain sendiri", ".com / .co.id atas nama showroom.", "Rp250rb", "per tahun"],
+    ["Domain sendiri", "Nama website sendiri atas nama showroom.", "Rp250rb", "per tahun"],
     ["Foto produk profesional", "Foto 10 mobil di showroom Anda (Jabodetabek).", "Rp1,2jt", "per sesi"],
     ["Input stok awal", "Kami masukkan data & foto stok lama Anda.", "Rp15rb", "per mobil"],
     ["Desain logo & warna", "Identitas visual baru untuk showroom.", "Rp1,5jt", "sekali"],
