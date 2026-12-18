@@ -14,13 +14,19 @@
     ["Dashboard admin", "Tambah, edit, hapus dan tandai terjual tanpa perlu paham coding."],
     ["Multi akun admin", "Owner membuat akun untuk staf, mengatur akses, reset password dan menonaktifkan akun."],
     ["Laporan penjualan", "Riwayat mobil terjual, omzet per bulan dan nilai stok terlihat di satu layar."],
+    ["Keuangan lengkap", "Catat modal beli, biaya perbaikan dan pengeluaran, lalu lihat laba per mobil dan per bulan."],
+    ["Laporan pengunjung", "Berapa orang yang membuka website dan mobil mana yang paling banyak dilihat."],
+    ["Rapi di semua layar", "Tampilan dirancang untuk HP lebih dulu, karena kebanyakan pembeli melihat dari HP."],
     ["Aman & cepat", "Login terenkripsi, batas percobaan login, dan hosting global Cloudflare yang cepat di HP."],
   ];
 
   const plans = [
-    { name: "Starter", price: "299rb", note: "Untuk showroom yang baru mulai online.", items: ["Website katalog + halaman Tentang kami", "Hingga 30 mobil aktif", "1 akun admin", "Tombol & pesan WhatsApp otomatis", "Subdomain gratis", "Dukungan via WhatsApp"] },
-    { name: "Bisnis", price: "499rb", note: "Paling pas untuk showroom yang aktif jualan.", popular: true, items: ["Semua fitur Starter", "Mobil tanpa batas", "Hingga 5 akun admin", "Laporan penjualan & omzet", "Domain .com gratis tahun pertama", "Update konten 2× per bulan"] },
-    { name: "Pro", price: "899rb", note: "Untuk dealer dengan banyak cabang & tim.", items: ["Semua fitur Bisnis", "Akun admin tanpa batas", "Simulasi kredit di setiap mobil", "SEO dasar & Google Business Profile", "Laporan pengunjung bulanan", "Prioritas dukungan, respon < 2 jam"] },
+    { name: "Starter", price: "299rb", note: "Untuk showroom yang baru mulai online.", items: [
+      "Website katalog + halaman Tentang kami", "Slider mobil unggulan otomatis", "Cari & filter stok", "Hingga 30 mobil aktif", "Galeri hingga 10 foto per mobil", "1 akun admin", "Tombol & pesan WhatsApp otomatis", "Subdomain gratis", "Hosting, keamanan & backup", "Dukungan via WhatsApp"] },
+    { name: "Bisnis", price: "499rb", note: "Paling pas untuk showroom yang aktif jualan.", popular: true, items: [
+      "Website katalog + halaman Tentang kami", "Slider mobil unggulan otomatis", "Cari & filter stok", "Mobil tanpa batas", "Galeri hingga 10 foto per mobil", "Hingga 5 akun admin", "Tombol & pesan WhatsApp otomatis", "Domain .com gratis tahun pertama", "Hosting, keamanan & backup", "Dukungan via WhatsApp", "Laporan penjualan & omzet", "Tandai terjual & riwayat penjualan"] },
+    { name: "Pro", price: "999rb", note: "Untuk dealer dengan banyak cabang & tim.", items: [
+      "Website katalog + halaman Tentang kami", "Slider mobil unggulan otomatis", "Cari & filter stok", "Mobil tanpa batas", "Galeri hingga 10 foto per mobil", "Hingga 15 akun admin", "Tombol & pesan WhatsApp otomatis", "Domain .com gratis tahun pertama", "Hosting, keamanan & backup", "Laporan penjualan & omzet", "Tandai terjual & riwayat penjualan", "Keuangan lengkap: modal, biaya & laba per mobil", "Catatan pengeluaran showroom", "Simulasi kredit di setiap mobil", "Laporan pengunjung website", "Prioritas dukungan"] },
   ];
 
   const addons = [
