@@ -1,8 +1,8 @@
 /* Presentation page for the Mobil Bekas website package — shown at /#mobilbekas */
 (() => {
   const DEMO = "https://mobil-bekas-1vm.pages.dev";
-  const MAIL = "fernandoliaw@yahoo.com";
-  const mail = (subject) => `mailto:${MAIL}?subject=${encodeURIComponent(subject)}`;
+  const WA = "6281211318800";
+  const wa = (text) => `https://api.whatsapp.com/send?phone=${WA}&text=${encodeURIComponent(text)}`;
   const check = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
   const features = [
@@ -88,7 +88,7 @@
         ${p.popular ? '<span class="plan-badge">Paling populer</span>' : ""}
         <h3>${p.name}</h3><p class="plan-note">${p.note}</p>
         <p class="plan-price"><span>Rp</span>${p.price}<small>/bulan</small></p>
-        <a class="pitch-btn${p.popular ? "" : " ghost"}" href="${mail(`Paket ${p.name} — Website Showroom`)}">Pilih ${p.name}</a>
+        <a class="pitch-btn${p.popular ? "" : " ghost"}" href="${wa(`Halo, saya tertarik dengan paket ${p.name} (Rp${p.price}/bulan) untuk website showroom mobil bekas.`)}" target="_blank" rel="noopener">Pilih ${p.name}</a>
         <a class="plan-try" href="${DEMO}/?plan=${p.name.toLowerCase()}" target="_blank" rel="noopener">Coba demo paket ${p.name} <span aria-hidden="true">→</span></a>
         <ul>${p.items.map((x) => `<li>${check}${x}</li>`).join("")}</ul>
       </article>`).join("")}</div>
@@ -113,7 +113,7 @@
   <section class="pitch-final wrap">
     <h2>Siap bawa showroom Anda online?</h2>
     <p>Ceritakan showroom Anda, dan saya kirimkan rekomendasi paket dalam 1×24 jam.</p>
-    <div class="pitch-cta"><a class="pitch-btn" href="${mail("Konsultasi — Website Showroom Mobil Bekas")}">Konsultasi gratis</a><a class="pitch-btn ghost" href="${DEMO}" target="_blank" rel="noreferrer">Buka demo <span aria-hidden="true">↗</span></a></div>
+    <div class="pitch-cta"><a class="pitch-btn" href="${wa("Halo, saya mau konsultasi gratis untuk website showroom mobil bekas.")}" target="_blank" rel="noopener">Konsultasi via WhatsApp</a><a class="pitch-btn ghost" href="${DEMO}" target="_blank" rel="noreferrer">Buka demo <span aria-hidden="true">↗</span></a></div>
   </section>`;
 
   const view = document.createElement("div");
