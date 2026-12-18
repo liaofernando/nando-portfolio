@@ -25,7 +25,7 @@
       "Website katalog + halaman Tentang kami", "Slider mobil unggulan otomatis", "Cari & filter stok", "Hingga 30 mobil aktif", "Galeri hingga 10 foto per mobil", "1 akun admin", "Tombol & pesan WhatsApp otomatis", "Subdomain gratis", "Hosting, keamanan & backup", "Dukungan via WhatsApp"] },
     { name: "Bisnis", price: "499rb", note: "Paling pas untuk showroom yang aktif jualan.", popular: true, items: [
       "Website katalog + halaman Tentang kami", "Slider mobil unggulan otomatis", "Cari & filter stok", "Mobil tanpa batas", "Galeri hingga 10 foto per mobil", "Hingga 5 akun admin", "Tombol & pesan WhatsApp otomatis", "Domain .com gratis tahun pertama", "Hosting, keamanan & backup", "Dukungan via WhatsApp", "Laporan penjualan & omzet", "Tandai terjual & riwayat penjualan"] },
-    { name: "Pro", price: "999rb", note: "Untuk dealer dengan banyak cabang & tim.", items: [
+    { name: "Pro", price: "799rb", note: "Untuk dealer dengan banyak cabang & tim.", items: [
       "Website katalog + halaman Tentang kami", "Slider mobil unggulan otomatis", "Cari & filter stok", "Mobil tanpa batas", "Galeri hingga 10 foto per mobil", "Hingga 15 akun admin", "Tombol & pesan WhatsApp otomatis", "Domain .com gratis tahun pertama", "Hosting, keamanan & backup", "Laporan penjualan & omzet", "Tandai terjual & riwayat penjualan", "Keuangan lengkap: modal, biaya & laba per mobil", "Catatan pengeluaran showroom", "Simulasi kredit di setiap mobil", "Laporan pengunjung website", "Prioritas dukungan"] },
   ];
 
