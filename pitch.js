@@ -89,6 +89,7 @@
         <h3>${p.name}</h3><p class="plan-note">${p.note}</p>
         <p class="plan-price"><span>Rp</span>${p.price}<small>/bulan</small></p>
         <a class="pitch-btn${p.popular ? "" : " ghost"}" href="${mail(`Paket ${p.name} — Website Showroom`)}">Pilih ${p.name}</a>
+        <a class="plan-try" href="${DEMO}/?plan=${p.name.toLowerCase()}" target="_blank" rel="noopener">Coba demo paket ${p.name} <span aria-hidden="true">→</span></a>
         <ul>${p.items.map((x) => `<li>${check}${x}</li>`).join("")}</ul>
       </article>`).join("")}</div>
     <p class="pitch-fine">Bayar tahunan, hemat 2 bulan. Harga belum termasuk PPN.</p>
