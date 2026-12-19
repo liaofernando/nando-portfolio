@@ -20,14 +20,14 @@
     ["Aman & cepat", "Login terenkripsi, batas percobaan login, dan hosting global Cloudflare yang cepat di HP."],
   ];
 
-  const PERIODS = [{ n: 1, label: "Bulanan" }, { n: 3, label: "3 bulan", tag: "Hemat 5%" }, { n: 6, label: "6 bulan", tag: "Hemat 10%" }, { n: 12, label: "1 tahun", tag: "Hemat 17%" }];
+  const PERIODS = [{ n: 1, label: "Bulanan" }, { n: 3, label: "3 bulan", tag: "Hemat 10%" }, { n: 6, label: "6 bulan", tag: "Hemat 15%" }, { n: 12, label: "1 tahun", tag: "Hemat 25%" }];
   const rb = (k) => (k * 1000).toLocaleString("id-ID");
   const plans = [
-    { name: "Starter", pm: [299, 285, 269, 249], note: "Untuk showroom yang baru mulai online.", items: [
+    { name: "Starter", pm: [299, 269, 254, 224], note: "Untuk showroom yang baru mulai online.", items: [
       "Website katalog + halaman Tentang kami", "Slider mobil unggulan otomatis", "Cari & filter stok", "Hingga 30 mobil aktif", "Galeri hingga 10 foto per mobil", "1 akun admin", "Tombol & pesan WhatsApp otomatis", "Subdomain gratis", "Hosting, keamanan & backup", "Dukungan via WhatsApp"] },
-    { name: "Bisnis", pm: [499, 475, 449, 415], note: "Paling pas untuk showroom yang aktif jualan.", popular: true, items: [
+    { name: "Bisnis", pm: [499, 449, 424, 374], note: "Paling pas untuk showroom yang aktif jualan.", popular: true, items: [
       "Website katalog + halaman Tentang kami", "Slider mobil unggulan otomatis", "Cari & filter stok", "Mobil tanpa batas", "Galeri hingga 10 foto per mobil", "Hingga 5 akun admin", "Tombol & pesan WhatsApp otomatis", "Domain gratis tahun pertama", "Hosting, keamanan & backup", "Dukungan via WhatsApp", "Laporan penjualan & omzet", "Tandai terjual & riwayat penjualan"] },
-    { name: "Pro", pm: [799, 759, 719, 665], note: "Untuk dealer dengan banyak cabang & tim.", items: [
+    { name: "Pro", pm: [799, 719, 679, 599], note: "Untuk dealer dengan banyak cabang & tim.", items: [
       "Website katalog + halaman Tentang kami", "Slider mobil unggulan otomatis", "Cari & filter stok", "Mobil tanpa batas", "Galeri hingga 10 foto per mobil", "Hingga 15 akun admin", "Tombol & pesan WhatsApp otomatis", "Domain gratis tahun pertama", "Hosting, keamanan & backup", "Laporan penjualan & omzet", "Tandai terjual & riwayat penjualan", "Keuangan lengkap: modal, biaya & laba per mobil", "Catatan pengeluaran showroom", "Simulasi kredit di setiap mobil", "Laporan pengunjung website", "Prioritas dukungan"] },
   ];
 
@@ -64,7 +64,7 @@
       <h1>Stok Anda online,<br /><span>pembeli datang lewat WhatsApp.</span></h1>
       <p class="pitch-lead">Website katalog dan dashboard admin siap pakai untuk showroom mobil bekas. Tanpa coding, tanpa ribet, online dalam 7 hari.</p>
       <div class="pitch-cta"><a class="pitch-btn" href="#paket">Lihat paket harga</a><a class="pitch-btn ghost" href="${DEMO}" target="_blank" rel="noreferrer">Coba demo langsung <span aria-hidden="true">↗</span></a></div>
-      <ul class="pitch-points"><li>${check}Mulai Rp249rb / bulan</li><li>${check}Tanpa biaya pembuatan</li><li>${check}Bisa update stok sendiri</li></ul>
+      <ul class="pitch-points"><li>${check}Mulai Rp224rb / bulan</li><li>${check}Tanpa biaya pembuatan</li><li>${check}Bisa update stok sendiri</li></ul>
     </div>
     <div class="pitch-shot"><img src="/previews/mobil-bekas.png" alt="Tampilan website Mobil Bekas" /></div>
   </section>

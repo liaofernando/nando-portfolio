@@ -230,11 +230,11 @@ html:has(.project-dialog[open]), html:has(.project-dialog[open]) body { overflow
 .plan-badge { position: absolute; top: -13px; left: 26px; padding: 5px 12px; border-radius: 999px; background: linear-gradient(110deg, var(--pc), var(--pc2)); color: #fff; font-size: 12px; font-weight: 700; }
 .plan h3 { margin: 0; font-size: 22px; }
 .plan-note { margin: 6px 0 18px; color: var(--muted); font-size: 14px; min-height: 42px; }
-.pitch-period { display: flex; width: fit-content; margin: 0 auto 26px; gap: 4px; padding: 5px; border-radius: 999px; background: #fff; border: 1px solid var(--line); box-shadow: 0 14px 30px -22px rgba(32,48,37,.45); }
-.pitch-period button { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 0 18px; border: 0; border-radius: 999px; background: none; color: var(--ink); font-family: inherit; font-size: 14.5px; font-weight: 600; cursor: pointer; transition: background .25s, color .25s; }
-.pitch-period button:hover { background: rgba(32,48,37,.06); }
+.pitch-period { display: flex; width: fit-content; margin: 0 auto 26px; gap: 6px; padding: 5px; border-radius: 999px; background: #fff; border: 1px solid var(--line); box-shadow: 0 14px 30px -22px rgba(32,48,37,.45); }
+.pitch-period button { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 0 18px; border: 1px solid var(--line); border-radius: 999px; background: #fbfaf7; color: var(--ink); font-family: inherit; font-size: 14.5px; font-weight: 600; cursor: pointer; transition: background .25s, color .25s, border-color .25s; }
+.pitch-period button:hover { background: rgba(32,48,37,.05); border-color: rgba(32,48,37,.22); }
 .pitch-period button em { font-style: normal; font-size: 11.5px; font-weight: 700; padding: 3px 8px; border-radius: 999px; background: #fff0e9; color: var(--pc); transition: background .25s, color .25s; }
-.pitch-period button[aria-checked="true"] { background: linear-gradient(110deg, var(--pc), var(--pc2)); color: #fff; box-shadow: 0 10px 22px -12px rgba(224,70,31,.8); }
+.pitch-period button[aria-checked="true"] { border-color: transparent; background: linear-gradient(110deg, var(--pc), var(--pc2)); color: #fff; box-shadow: 0 10px 22px -12px rgba(224,70,31,.8); }
 .pitch-period button[aria-checked="true"] em { background: rgba(255,255,255,.22); color: #fff; }
 .plan-bill { margin: -10px 0 20px; font-size: 13.5px; color: var(--muted); min-height: 20px; transition: opacity .16s, translate .16s; }
 .plan-bill s { margin-left: 6px; color: var(--faint); }
