@@ -20,14 +20,14 @@
     ["Aman & cepat", "Login terenkripsi, batas percobaan login, dan hosting global Cloudflare yang cepat di HP."],
   ];
 
-  const PERIODS = [{ n: 3, label: "3 bulan" }, { n: 6, label: "6 bulan", tag: "Hemat 10%" }, { n: 12, label: "1 tahun", tag: "Hemat 17%" }];
+  const PERIODS = [{ n: 1, label: "Bulanan" }, { n: 3, label: "3 bulan", tag: "Hemat 5%" }, { n: 6, label: "6 bulan", tag: "Hemat 10%" }, { n: 12, label: "1 tahun", tag: "Hemat 17%" }];
   const rb = (k) => (k * 1000).toLocaleString("id-ID");
   const plans = [
-    { name: "Starter", pm: [299, 269, 249], note: "Untuk showroom yang baru mulai online.", items: [
+    { name: "Starter", pm: [299, 285, 269, 249], note: "Untuk showroom yang baru mulai online.", items: [
       "Website katalog + halaman Tentang kami", "Slider mobil unggulan otomatis", "Cari & filter stok", "Hingga 30 mobil aktif", "Galeri hingga 10 foto per mobil", "1 akun admin", "Tombol & pesan WhatsApp otomatis", "Subdomain gratis", "Hosting, keamanan & backup", "Dukungan via WhatsApp"] },
-    { name: "Bisnis", pm: [499, 449, 415], note: "Paling pas untuk showroom yang aktif jualan.", popular: true, items: [
+    { name: "Bisnis", pm: [499, 475, 449, 415], note: "Paling pas untuk showroom yang aktif jualan.", popular: true, items: [
       "Website katalog + halaman Tentang kami", "Slider mobil unggulan otomatis", "Cari & filter stok", "Mobil tanpa batas", "Galeri hingga 10 foto per mobil", "Hingga 5 akun admin", "Tombol & pesan WhatsApp otomatis", "Domain gratis tahun pertama", "Hosting, keamanan & backup", "Dukungan via WhatsApp", "Laporan penjualan & omzet", "Tandai terjual & riwayat penjualan"] },
-    { name: "Pro", pm: [799, 719, 665], note: "Untuk dealer dengan banyak cabang & tim.", items: [
+    { name: "Pro", pm: [799, 759, 719, 665], note: "Untuk dealer dengan banyak cabang & tim.", items: [
       "Website katalog + halaman Tentang kami", "Slider mobil unggulan otomatis", "Cari & filter stok", "Mobil tanpa batas", "Galeri hingga 10 foto per mobil", "Hingga 15 akun admin", "Tombol & pesan WhatsApp otomatis", "Domain gratis tahun pertama", "Hosting, keamanan & backup", "Laporan penjualan & omzet", "Tandai terjual & riwayat penjualan", "Keuangan lengkap: modal, biaya & laba per mobil", "Catatan pengeluaran showroom", "Simulasi kredit di setiap mobil", "Laporan pengunjung website", "Prioritas dukungan"] },
   ];
 
@@ -85,7 +85,7 @@
 
   <section class="pitch-sec wrap" id="paket">
     <div class="pitch-head"><p class="eyebrow">Paket berlangganan</p><h2>Pilih periode, tanpa biaya pembuatan.</h2><p class="pitch-sub">Semua paket sudah termasuk hosting, keamanan, backup, dan perbaikan bug.</p></div>
-    <div class="pitch-period" role="radiogroup" aria-label="Periode pembayaran">${PERIODS.map((d, i) => `<button type="button" role="radio" data-per="${i}" aria-checked="${i === 2}">${d.label}${d.tag ? `<em>${d.tag}</em>` : ""}</button>`).join("")}</div>
+    <div class="pitch-period" role="radiogroup" aria-label="Periode pembayaran">${PERIODS.map((d, i) => `<button type="button" role="radio" data-per="${i}" aria-checked="${i === 3}">${d.label}${d.tag ? `<em>${d.tag}</em>` : ""}</button>`).join("")}</div>
     <div class="pitch-plans">${plans.map((p) => `
       <article class="plan${p.popular ? " is-popular" : ""}" data-plan="${p.name}">
         ${p.popular ? '<span class="plan-badge">Paling populer</span>' : ""}
@@ -96,7 +96,7 @@
         <a class="plan-try" href="${DEMO}/?plan=${p.name.toLowerCase()}" target="_blank" rel="noopener">Coba demo paket ${p.name} <span aria-hidden="true">→</span></a>
         <ul>${p.items.map((x) => `<li>${check}${x}</li>`).join("")}</ul>
       </article>`).join("")}</div>
-    <p class="pitch-fine">Dibayar di muka per periode. Harga per bulan adalah total dibagi jumlah bulan. Harga belum termasuk PPN.</p>
+    <p class="pitch-fine">Paket 3 bulan, 6 bulan, dan 1 tahun dibayar di muka; harga per bulan adalah total dibagi jumlah bulan. Harga belum termasuk PPN.</p>
   </section>
 
   <section class="pitch-sec wrap">
@@ -166,8 +166,8 @@
       const pr = el.querySelector(".plan-price"), bill = el.querySelector("[data-bill]");
       const apply = () => {
         el.querySelector("[data-pm]").textContent = m + "rb";
-        bill.innerHTML = `Rp${rb(total)} untuk ${d.label}` + (i ? ` <s>Rp${rb(p.pm[0] * d.n)}</s>` : "");
-        el.querySelector("[data-wa]").href = wa(`Halo, saya tertarik dengan paket ${p.name} — ${d.label} (Rp${rb(total)}) untuk website showroom mobil bekas.`);
+        bill.innerHTML = d.n === 1 ? "Ditagih setiap bulan" : `Rp${rb(total)} untuk ${d.label}` + ` <s>Rp${rb(p.pm[0] * d.n)}</s>`;
+        el.querySelector("[data-wa]").href = wa(`Halo, saya tertarik dengan paket ${p.name} — ${d.n === 1 ? "bulanan (Rp" + rb(total) + "/bulan)" : d.label + " (Rp" + rb(total) + ")"} untuk website showroom mobil bekas.`);
       };
       if (!anim) return apply();
       pr.classList.add("is-swap"); bill.classList.add("is-swap");
@@ -175,7 +175,7 @@
     });
   };
   view.addEventListener("click", (e) => { const b = e.target.closest("[data-per]"); if (b) setPeriod(+b.dataset.per, true); });
-  setPeriod(2, false);
+  setPeriod(3, false);
   window.addEventListener("hashchange", route);
   route();
 })();
